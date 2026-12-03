@@ -1,0 +1,28 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Packaging (PyInstaller)
+build/
+dist/
+*.spec
+
+# Logs & local runtime data
+logs/*.log
+*.db
+*.sqlite3
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
